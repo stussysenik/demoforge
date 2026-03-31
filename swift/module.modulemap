@@ -1,0 +1,4 @@
+module DemoForgeBridge [system] {
+    header "capture_bridge.h"
+    export *
+}
